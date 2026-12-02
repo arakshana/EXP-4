@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |A.RAKSHANA| **Reg. No.:** |26005835 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |02.12.26| **Batch / Section:** |19EE305 |
 
 ---
 
@@ -53,25 +53,26 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ### Half wave rectifier without filter
 
-*[ Insert the half wave rectifier without filter circuit diagram here ]*
+<img width="1047" height="495" alt="4-2" src="https://github.com/user-attachments/assets/1cea7564-84dc-4f20-9728-16cf7e516710" />
 
 **Figure 1:** Half wave rectifier without filter
 
 ### Half wave rectifier with filter
-
-*[ Insert the half wave rectifier with filter circuit diagram here ]*
+<img width="1027" height="600" alt="4-3" src="https://github.com/user-attachments/assets/068cabd4-3e8a-4b9a-87d1-736d7bc680f6" />
 
 **Figure 2:** Half wave rectifier with filter
 
 ### Full wave bridge rectifier without filter
 
-*[ Insert the full wave bridge rectifier without filter circuit diagram here ]*
+<img width="1041" height="571" alt="4-4" src="https://github.com/user-attachments/assets/1e62a56e-1472-415a-b9ce-48591de1a9d5" />
+
 
 **Figure 3:** Full wave bridge rectifier without filter
 
 ### Full wave bridge rectifier with filter
 
-*[ Insert the full wave bridge rectifier with filter circuit diagram here ]*
+<img width="1027" height="615" alt="4-5" src="https://github.com/user-attachments/assets/368a1858-06d1-4af5-b7eb-f3155d6608f0" />
+
 
 **Figure 4:** Full wave bridge rectifier with filter
 
